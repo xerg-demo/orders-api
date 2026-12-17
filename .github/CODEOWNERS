@@ -1,0 +1,3 @@
+*                              @xerg-demo/backend
+/src/stripe.ts                 @xerg-demo/payments
+/src/routes/stripe-webhook.ts  @xerg-demo/payments
